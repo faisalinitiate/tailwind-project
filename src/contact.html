@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaStream - Contact Us</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Outfit', sans-serif;
+    }
+
+    /* Glassmorphism effect for the form */
+    .glass {
+      backdrop-filter: blur(20px);
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    /* Floating labels */
+    input:focus + label,
+    textarea:focus + label,
+    input:not(:placeholder-shown) + label,
+    textarea:not(:placeholder-shown) + label {
+      transform: translateY(-1.5rem);
+      font-size: 0.75rem;
+      color: #3b82f6;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-r from-purple-900 via-pink-900 to-red-900 text-white">
+
+  <!-- Navbar -->
+  <header class="bg-gray-900 bg-opacity-50 shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-400">NovaStream</h1>
+      <nav class="space-x-6 hidden md:flex">
+        <a href="index.html" class="hover:text-blue-300 transition">Home</a>
+        <a href="movies.html" class="hover:text-blue-300 transition">Movies</a>
+        <a href="tvshows.html" class="hover:text-blue-300 transition">TV Shows</a>
+        <a href="music.html" class="hover:text-blue-300 transition">Music</a>
+        <a href="contact.html" class="text-blue-400 font-semibold">Contact</a>
+      </nav>
+      <button class="md:hidden text-blue-400" id="mobile-menu-btn">☰</button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="hidden md:hidden bg-gray-800 bg-opacity-70" id="mobile-menu">
+      <a href="index.html" class="block px-6 py-3 hover:bg-gray-700">Home</a>
+      <a href="movies.html" class="block px-6 py-3 hover:bg-gray-700">Movies</a>
+      <a href="tvshows.html" class="block px-6 py-3 hover:bg-gray-700">TV Shows</a>
+      <a href="music.html" class="block px-6 py-3 hover:bg-gray-700">Music</a>
+      <a href="contact.html" class="block px-6 py-3 bg-gray-700">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative h-[60vh] flex items-center justify-center text-center">
+    <div class="px-6 z-10">
+      <h2 class="text-4xl md:text-6xl font-extrabold mb-4">Get in Touch</h2>
+      <p class="text-lg md:text-xl text-gray-200">Have questions or feedback? We’d love to hear from you!</p>
+    </div>
+    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section class="py-16">
+    <div class="container mx-auto px-6 max-w-4xl">
+
+      <div class="bg-white/10 glass p-10 rounded-3xl shadow-2xl">
+        <h3 class="text-3xl font-bold mb-6 text-center text-blue-400">Send Us a Message</h3>
+        <form class="space-y-6">
+
+          <!-- Name -->
+          <div class="relative">
+            <input type="text" id="name" placeholder=" " class="w-full p-4 rounded-lg bg-white/20 text-white focus:bg-white/10 focus:outline-none transition">
+            <label for="name" class="absolute left-4 top-4 text-gray-300 pointer-events-none transition-all">Your Name</label>
+          </div>
+
+          <!-- Email -->
+          <div class="relative">
+            <input type="email" id="email" placeholder=" " class="w-full p-4 rounded-lg bg-white/20 text-white focus:bg-white/10 focus:outline-none transition">
+            <label for="email" class="absolute left-4 top-4 text-gray-300 pointer-events-none transition-all">Your Email</label>
+          </div>
+
+          <!-- Message -->
+          <div class="relative">
+            <textarea id="message" rows="5" placeholder=" " class="w-full p-4 rounded-lg bg-white/20 text-white focus:bg-white/10 focus:outline-none transition"></textarea>
+            <label for="message" class="absolute left-4 top-4 text-gray-300 pointer-events-none transition-all">Your Message</label>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="w-full bg-blue-500 hover:bg-blue-600 transition px-6 py-3 rounded-full font-semibold text-lg shadow-lg shadow-blue-500/50">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Contact Info Cards -->
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6 text-center">
+        <div class="bg-white/10 glass p-6 rounded-2xl hover:scale-105 transform transition shadow-lg">
+          <h4 class="font-bold text-xl mb-2 text-blue-400">Email</h4>
+          <p>support@novastream.com</p>
+        </div>
+        <div class="bg-white/10 glass p-6 rounded-2xl hover:scale-105 transform transition shadow-lg">
+          <h4 class="font-bold text-xl mb-2 text-blue-400">Phone</h4>
+          <p>+1 234 567 890</p>
+        </div>
+        <div class="bg-white/10 glass p-6 rounded-2xl hover:scale-105 transform transition shadow-lg">
+          <h4 class="font-bold text-xl mb-2 text-blue-400">Address</h4>
+          <p>123 Nova Street, Stream City</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="bg-blue-500 py-16 text-center text-gray-900">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-4">Stay Connected</h3>
+      <p class="mb-6 text-lg">Subscribe to our newsletter for the latest updates on movies, TV shows, and music!</p>
+      <a href="#" class="bg-white text-blue-600 font-semibold px-6 py-3 rounded-full hover:bg-gray-100 transition">Subscribe Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 py-8 text-center text-gray-500 text-sm">
+    <div class="container mx-auto px-6">
+      <p>&copy; 2025 NovaStream. All rights reserved.</p>
+      <div class="mt-4 flex justify-center space-x-6">
+        <a href="#" class="hover:text-white">Privacy</a>
+        <a href="#" class="hover:text-white">Terms</a>
+        <a href="#" class="hover:text-white">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu Script -->
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  </script>
+
+</body>
+</html>
